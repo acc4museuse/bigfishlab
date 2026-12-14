@@ -3,7 +3,8 @@
 # PrepRound
 
 Category: Tools / AI Tools
-Status: Archived (site offline); free skill edition submitted to Agensi for review
+Status: Site archived; free skill edition live on Agensi
+Try it: https://www.agensi.io/skills/prepround-mock-interview
 
 AI mock-interview practice: role-based questions, follow-up probing, calibrated scoring and feedback.
 

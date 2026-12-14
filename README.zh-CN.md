@@ -13,7 +13,7 @@
 - **[叠境 LayerLab](projects/layerlab.zh-CN.md)** — 一张图拆出立体世界：分层拆解、3D 爆炸视图、视差动效、会动的明信片 👉 [在线体验](https://layers.bigfishlab.us.ci)
 
 ### AI 工具 AI Tools
-- **[PrepRound](projects/prepround.zh-CN.md)** — AI 模拟面试练习（已归档，免费 skill 版在 Agensi 审核中）
+- **[PrepRound](projects/prepround.zh-CN.md)** — AI 模拟面试练习（网站已归档，免费 skill 版已在 [Agensi](https://www.agensi.io/skills/prepround-mock-interview) 上线）
 
 ## 游戏 Games
 

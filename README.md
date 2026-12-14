@@ -12,7 +12,7 @@ An indie lab building small, polished tools and games.
 - **[LayerLab](projects/layerlab.md)** — One image, a layered 3D world: layer decomposition, exploded 3D view, parallax motion, living postcards 👉 [Live demo](https://layers.bigfishlab.us.ci)
 
 ### AI Tools
-- **[PrepRound](projects/prepround.md)** — AI mock-interview practice (archived; free skill edition under review on Agensi)
+- **[PrepRound](projects/prepround.md)** — AI mock-interview practice (site archived; free skill edition live on [Agensi](https://www.agensi.io/skills/prepround-mock-interview))
 
 ## Games
 
