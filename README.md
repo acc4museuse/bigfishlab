@@ -2,27 +2,29 @@
 
 独立小产品实验室，做小而精的工具和游戏。/ An indie lab building small, polished tools and games.
 
-## 在线体验 · Live Projects
+> 本仓为项目橱窗：每个项目一份公开介绍（README），不包含源码。点进项目页看详情，或直接点体验链接上手。
+> This repo is a showcase: one public README per project, no source code.
 
-### 叠境 LayerLab
-一张图拆出立体世界：图片分层拆解、3D 爆炸分层视图、视差动效、会动的明信片。
-One image, a layered 3D world: layer decomposition, exploded 3D view, parallax motion, living postcards.
-👉 https://layers.bigfishlab.us.ci
+## 工具 Tools
 
-### 键盘云端大逃亡 Keyboard Runner
-在云端巨型键盘上逃亡的跑酷游戏：6 个关卡、不同 Boss、弯道与踩键反馈。
-A runner on a giant floating keyboard: 6 stages, rotating bosses, curved track, tactile key presses.
-👉 https://keys.bigfishlab.us.ci
+### 图像工具 Image Tools
+- **[叠境 LayerLab](projects/layerlab.md)** — 一张图拆出立体世界：分层拆解、3D 爆炸视图、视差动效、会动的明信片 👉 [在线体验](https://layers.bigfishlab.us.ci)
 
-### Calpher Speed
-浏览器里的 3D 赛车：城镇高速、漂移、氮气、尾流加速。
-A 3D browser racer: city highway, drifting, nitro, slipstream.
-👉 https://sunbreak.bigfishlab.us.ci
+### AI 工具 AI Tools
+- **[PrepRound](projects/prepround.md)** — AI 模拟面试练习（已归档，免费 skill 版在 Agensi 审核中）
+
+## 游戏 Games
+
+### 跑酷 Runner
+- **[键盘云端大逃亡 Keyboard Runner](projects/keyboard-runner.md)** — 云端巨型键盘跑酷：6 关、多 Boss、弯道、踩键反馈 👉 [在线体验](https://keys.bigfishlab.us.ci)
+
+### 赛车 Racing
+- **[Calpher Speed](projects/calpher-speed.md)** — 浏览器 3D 赛车：城镇高速、漂移、氮气、尾流 👉 [在线体验](https://sunbreak.bigfishlab.us.ci)
+
+### 推理 Reasoning
+- **[一碗汤](projects/yiwantang.md)** — 海龟汤推理小游戏（已归档）
 
 ## 合作联系 · Contact
 
-产品合作、上架邀约、技术交流，欢迎邮件：ca1pher.xh@gmail.com
+产品合作、上架邀约、技术交流：ca1pher.xh@gmail.com
 For partnerships, marketplace listings, or tech chat: ca1pher.xh@gmail.com
-
----
-源码未公开。本页仅作项目展示。/ Source code is not public; this page is a showcase only.
