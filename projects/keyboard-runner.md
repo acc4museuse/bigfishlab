@@ -1,20 +1,20 @@
-# 键盘云端大逃亡 Keyboard Runner
+**English** | [简体中文](keyboard-runner.zh-CN.md)
 
-分类：游戏 / 跑酷 · Category: Games / Runner
-状态：在线 · Status: Live
-体验：https://keys.bigfishlab.us.ci
+# Keyboard Runner
 
-在云端巨型键盘上逃亡：兔子信使踩着键帽奔跑，身后 Boss 步步逼近。6 个关卡、每关不同 Boss（猫头鹰、黑猫女巫、九尾狐、冰龙、凤凰），弯曲的键盘跑道，踩键凹陷发光带机械咔哒声。
+Category: Games / Runner
+Status: Live
+Live demo: https://keys.bigfishlab.us.ci
 
-Escape across a giant floating keyboard: a rabbit courier sprints over keycaps with a boss closing in. 6 stages, rotating bosses, a curving track, and tactile key presses that depress, glow and click.
+Escape across a giant floating keyboard: a rabbit courier sprints over keycaps with a boss closing in. 6 stages, rotating bosses (owl, witch cat, nine-tailed fox, ice dragon, phoenix), a curving track, and tactile key presses that depress, glow and click.
 
-## 玩法 How to play
-- WASD / 方向键移动，空格跳跃，按住 Shift 减速，U 升级，Esc 暂停
-- 手机：虚拟摇杆 + 跳跃键，下滑滑铲
-- 收集字母赚经验，在升级商店强化弹簧鞋、磁铁、护盾、耐力
-- 三颗心制，Boss 俯冲有落点预警，冲过金色拱门过关
+## How to play
+- WASD / arrow keys to move, Space to jump, hold Shift to slow down, U for upgrades, Esc to pause
+- Mobile: virtual joystick + jump button, swipe down to slide
+- Collect letters to earn XP; upgrade spring shoes, magnet, shield and stamina
+- 3 hearts; boss dives are telegraphed with a landing marker; clear the stage through the golden arch
 
-## 关键词 Keywords
-browser game, endless runner, keyboard game, 3D runner, 跑酷游戏, 键盘游戏
+## Keywords
+browser game, endless runner, keyboard game, 3D runner
 
-联系 Contact: ca1pher.xh@gmail.com
+Contact: ca1pher.xh@gmail.com
